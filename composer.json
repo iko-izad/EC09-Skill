@@ -1,0 +1,17 @@
+{
+    "name": "cyborg15b2rwekg/doudouwe",
+    "autoload": {
+        "psr-4": {
+            "Cyborg15b2rwekg\\Doudouwe\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "iko-izad",
+            "email": "izadmadibacar@gmail.com"
+        }
+    ],
+    "require": {
+        "psr/container": "^2.0"
+    }
+}
